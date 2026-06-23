@@ -1,0 +1,17 @@
+build/
+bin/
+
+*.o
+*.a
+*.so
+
+.vscode/
+.idea/
+
+.env
+.env.*
+!.env.example
+
+*.log
+
+.DS_Store
